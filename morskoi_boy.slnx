@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="morskoi_boy.vcxproj" Id="e99c9caa-3232-4290-944a-5acbaa99a416" />
+</Solution>
