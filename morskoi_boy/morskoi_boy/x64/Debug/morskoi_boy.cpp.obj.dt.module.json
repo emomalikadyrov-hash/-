@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "morskoi_boy\\x64\\Debug\\morskoi_boy.obj",
+            "outputs": [
+                "morskoi_boy\\x64\\Debug\\morskoi_boy.cpp.obj.dt.module.json",
+                "morskoi_boy\\x64\\Debug\\morskoi_boy.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
